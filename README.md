@@ -6,8 +6,8 @@
 ║                                                                              ║
 ║   $ cat about.txt                                                            ║
 ║   > Junior Fullstack Developer                                               ║
-║   > Software Engineering Student @ University of Hradec Králové             ║
-║   > Currently on Erasmus @ University of Stavanger, Norway 🇳🇴               ║
+║   > Software Engineering Student @ University of Hradec Králové              ║
+║   > Currently on Erasmus @ University of Stavanger, Norway                   ║
 ║                                                                              ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 ```
@@ -53,12 +53,6 @@ $ cat contacts.json
   "location": "Cvikov, CZ → Stavanger, NO → Amsterdam, NL"
 }
 ```
-
-## 📈 GitHub Stats
-
-![Jakub's GitHub stats](https://github-readme-stats.vercel.app/api?username=JakubSilny&show_icons=true&theme=dark&bg_color=000000&title_color=00ff88&text_color=00d4ff&icon_color=00ff88&border_color=00ff88)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JakubSilny&layout=compact&theme=dark&bg_color=000000&title_color=00ff88&text_color=00d4ff&border_color=00ff88)](https://github.com/JakubSilny)
 
 ## 💡 Currently Learning
 
